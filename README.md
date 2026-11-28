@@ -50,7 +50,7 @@ A 20-chapter series taking you from blinking an LED to shipping a connected indu
 <a href="https://www.youtube.com/watch?v=CxwP3433lGU">
 <img src="https://img.youtube.com/vi/CxwP3433lGU/hqdefault.jpg" width="260">
 <br>
-<sub><b>ESP32 DC Motor Tutorial L298N Speed & Direction Chap...</b></sub>
+<sub><b>ESP32 DC Motor Tutorial: L298N Speed & Direction (Ch...</b></sub>
 </a>
 </td><td align="center" width="33%">
 <a href="https://www.youtube.com/watch?v=wtQchVPb7JU">
