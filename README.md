@@ -47,6 +47,12 @@ A 20-chapter series taking you from blinking an LED to shipping a connected indu
 <table align="center">
   <tr>
 <!-- BLOG-POST-LIST:START --><td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=7gsofP_f2yk">
+<img src="https://img.youtube.com/vi/7gsofP_f2yk/hqdefault.jpg" width="260">
+<br>
+<sub><b>Heltec LoRa 32 V3: Everything You Need to Know</b></sub>
+</a>
+</td><td align="center" width="33%">
 <a href="https://www.youtube.com/watch?v=CxwP3433lGU">
 <img src="https://img.youtube.com/vi/CxwP3433lGU/hqdefault.jpg" width="260">
 <br>
@@ -57,12 +63,6 @@ A 20-chapter series taking you from blinking an LED to shipping a connected indu
 <img src="https://img.youtube.com/vi/wtQchVPb7JU/hqdefault.jpg" width="260">
 <br>
 <sub><b>What is a Relay? How It Actually Works (Chapter 14.2)</b></sub>
-</a>
-</td><td align="center" width="33%">
-<a href="https://www.youtube.com/watch?v=P1cG6zuEiBM">
-<img src="https://img.youtube.com/vi/P1cG6zuEiBM/hqdefault.jpg" width="260">
-<br>
-<sub><b>ESP32 Tutorial: What Is an Actuator? Relays, Motors ...</b></sub>
 </a>
 </td><!-- BLOG-POST-LIST:END -->
   </tr>
