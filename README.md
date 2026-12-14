@@ -47,6 +47,12 @@ A 20-chapter series taking you from blinking an LED to shipping a connected indu
 <table align="center">
   <tr>
 <!-- BLOG-POST-LIST:START --><td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=U5f4BjIXkR8">
+<img src="https://img.youtube.com/vi/U5f4BjIXkR8/hqdefault.jpg" width="260">
+<br>
+<sub><b>Why You Should Use FreeRTOS for Your ESP32 Projects ...</b></sub>
+</a>
+</td><td align="center" width="33%">
 <a href="https://www.youtube.com/watch?v=c_Pi3DLOVWI">
 <img src="https://img.youtube.com/vi/c_Pi3DLOVWI/hqdefault.jpg" width="260">
 <br>
@@ -57,12 +63,6 @@ A 20-chapter series taking you from blinking an LED to shipping a connected indu
 <img src="https://img.youtube.com/vi/9mCUMx_7wtM/hqdefault.jpg" width="260">
 <br>
 <sub><b>ESP32 Servo Tutorial: SG90 + Potentiometer Control (...</b></sub>
-</a>
-</td><td align="center" width="33%">
-<a href="https://www.youtube.com/watch?v=7gsofP_f2yk">
-<img src="https://img.youtube.com/vi/7gsofP_f2yk/hqdefault.jpg" width="260">
-<br>
-<sub><b>Heltec LoRa 32 V3: Everything You Need to Know</b></sub>
 </a>
 </td><!-- BLOG-POST-LIST:END -->
   </tr>
