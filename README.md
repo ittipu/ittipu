@@ -47,6 +47,12 @@ A 20-chapter series taking you from blinking an LED to shipping a connected indu
 <table align="center">
   <tr>
 <!-- BLOG-POST-LIST:START --><td align="center" width="33%">
+<a href="https://www.youtube.com/watch?v=LJIrgHzIIIs">
+<img src="https://img.youtube.com/vi/LJIrgHzIIIs/hqdefault.jpg" width="260">
+<br>
+<sub><b>No WiFi, No SIM? Send Data with LoRa! Heltec V3 for ...</b></sub>
+</a>
+</td><td align="center" width="33%">
 <a href="https://www.youtube.com/watch?v=2OVS-jecivc">
 <img src="https://img.youtube.com/vi/2OVS-jecivc/hqdefault.jpg" width="260">
 <br>
@@ -57,12 +63,6 @@ A 20-chapter series taking you from blinking an LED to shipping a connected indu
 <img src="https://img.youtube.com/vi/U5f4BjIXkR8/hqdefault.jpg" width="260">
 <br>
 <sub><b>ESP32 FreeRTOS Tutorial: Tasks, Dual Cores & Queues ...</b></sub>
-</a>
-</td><td align="center" width="33%">
-<a href="https://www.youtube.com/watch?v=c_Pi3DLOVWI">
-<img src="https://img.youtube.com/vi/c_Pi3DLOVWI/hqdefault.jpg" width="260">
-<br>
-<sub><b>ESP32 Deep Sleep Tutorial: Timer, Touch & Button Wak...</b></sub>
 </a>
 </td><!-- BLOG-POST-LIST:END -->
   </tr>
